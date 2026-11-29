@@ -687,3 +687,5 @@
 27-11-2026 || Worked on fixing my developement workflows toolings like debloating them, fixing then according to my usecase etc.
 
 28-11-2026 || Explored some more rabbitMQ features.
+
+29-11-2026 || Added mac support to the fan-control script.
