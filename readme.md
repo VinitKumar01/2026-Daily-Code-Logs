@@ -689,3 +689,5 @@
 28-11-2026 || Explored some more rabbitMQ features.
 
 29-11-2026 || Added mac support to the fan-control script.
+
+30-11-2026 || Implemented publisher and subscriber using rabbitMQ.
