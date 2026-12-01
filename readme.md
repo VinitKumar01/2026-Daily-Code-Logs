@@ -691,3 +691,7 @@
 29-11-2026 || Added mac support to the fan-control script.
 
 30-11-2026 || Implemented publisher and subscriber using rabbitMQ.
+
+## December
+
+01-12-2026 || Built an in house product label generator and made product filtering to show sub-categories too in client project.
