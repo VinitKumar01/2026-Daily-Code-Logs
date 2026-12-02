@@ -695,3 +695,5 @@
 ## December
 
 01-12-2026 || Built an in house product label generator and made product filtering to show sub-categories too in client project.
+
+02-12-2026 || Learnt more about 8086 microprocessor.
