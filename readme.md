@@ -699,3 +699,5 @@
 02-12-2026 || Learnt more about 8086 microprocessor.
 
 03-12-2026 || Implemented the seva package selector in admin panel and made dob, tob etc. optional in signup for client project.
+
+04-12-2026 || Learnt about firewalls and other computer network concepts in detail.
