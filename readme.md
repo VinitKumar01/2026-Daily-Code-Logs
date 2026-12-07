@@ -705,3 +705,5 @@
 05-12-2026 || Implemented routing using rabbitMQ.
 
 06-12-2026 || Learnt about multi-threading, AWT and swing in java and implemented some code examples.
+
+07-12-2026 || Learnt about JDBC and ODBC in java and implemented some code examples.
