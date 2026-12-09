@@ -709,3 +709,5 @@
 07-12-2026 || Learnt about JDBC and ODBC in java and implemented some code examples.
 
 08-12-2026 || Revised basic bash concepts and syntax.
+
+09-12-2026 || Revised basic lua concepts like tables, meta tables, etc.
