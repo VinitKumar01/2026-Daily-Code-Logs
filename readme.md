@@ -713,3 +713,5 @@
 09-12-2026 || Revised basic lua concepts like tables, meta tables, etc.
 
 10-12-2026 || Implemented the static UI base for the new client project.
+
+11-12-2026 || Implemented the initial admin panel, db schema and some quality improvements for client project.
