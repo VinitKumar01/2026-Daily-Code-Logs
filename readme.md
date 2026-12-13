@@ -717,3 +717,5 @@
 11-12-2026 || Implemented the initial admin panel, db schema and some quality improvements for client project.
 
 12-12-2026 || Implemented the performance improvements, improved UI fallback skeleton and many more for client project.
+
+13-12-2026 || Figured out some service failure issues (whitelisting) in client project.
