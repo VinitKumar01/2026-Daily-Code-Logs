@@ -719,3 +719,5 @@
 12-12-2026 || Implemented the performance improvements, improved UI fallback skeleton and many more for client project.
 
 13-12-2026 || Figured out some service failure issues (whitelisting) in client project.
+
+14-12-2026 || Product alignment and removed a lot of unnecessary stuff and simplified the client project.
