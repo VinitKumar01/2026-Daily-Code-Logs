@@ -725,3 +725,5 @@
 15-12-2026 || Enforced product primary categories, unified catalog admin, and simplified forms in client project.
 
 16-12-2026 || Added product key benefits, configurable broadcast test phone, and relevance-ranked product search in client project.
+
+17-12-2026 || Hardened WhatsApp order dispatches, prevented duplicate sends, and upgraded templates to interactive cards in client project.
