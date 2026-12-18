@@ -727,3 +727,5 @@
 16-12-2026 || Added product key benefits, configurable broadcast test phone, and relevance-ranked product search in client project.
 
 17-12-2026 || Hardened WhatsApp order dispatches, prevented duplicate sends, and upgraded templates to interactive cards in client project.
+
+18-12-2026 || Learnt more about the message streams like kafka.
