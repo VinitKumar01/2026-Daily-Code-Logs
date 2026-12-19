@@ -729,3 +729,5 @@
 17-12-2026 || Hardened WhatsApp order dispatches, prevented duplicate sends, and upgraded templates to interactive cards in client project.
 
 18-12-2026 || Learnt more about the message streams like kafka.
+
+19-12-2026 || Implemented basic event streaming using appache kafka.
