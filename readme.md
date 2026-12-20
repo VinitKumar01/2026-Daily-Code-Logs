@@ -731,3 +731,5 @@
 18-12-2026 || Learnt more about the message streams like kafka.
 
 19-12-2026 || Implemented basic event streaming using appache kafka.
+
+20-12-2026 || Implemented multiple consumer event streaming using appache kafka.
