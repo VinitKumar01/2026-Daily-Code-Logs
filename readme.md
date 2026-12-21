@@ -733,3 +733,5 @@
 19-12-2026 || Implemented basic event streaming using appache kafka.
 
 20-12-2026 || Implemented multiple consumer event streaming using appache kafka.
+
+21-12-2026 || Implemented multiple consumer with separate key event streaming using appache kafka.
