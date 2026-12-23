@@ -737,3 +737,5 @@
 21-12-2026 || Implemented multiple consumer with separate key event streaming using appache kafka.
 
 22-12-2026 || Implemented crash recovery for event streaming using appache kafka.
+
+23-12-2026 || Implemented fan-out event streaming using appache kafka.
