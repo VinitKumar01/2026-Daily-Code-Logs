@@ -739,3 +739,5 @@
 22-12-2026 || Implemented crash recovery for event streaming using appache kafka.
 
 23-12-2026 || Implemented fan-out event streaming using appache kafka.
+
+24-12-2026 || Learnt about flag package and then implement an example in go for a CLI project.
