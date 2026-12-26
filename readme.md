@@ -743,3 +743,5 @@
 24-12-2026 || Learnt about flag package and then implement an example in go for a CLI project.
 
 25-12-2026 || Removed cookie banner permission needed for meta pixel to get real numbers in the dashboard for client project.
+
+26-12-2026 || Revised some golang basics via some coding challanges.
