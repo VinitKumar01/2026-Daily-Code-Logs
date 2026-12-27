@@ -745,3 +745,5 @@
 25-12-2026 || Removed cookie banner permission needed for meta pixel to get real numbers in the dashboard for client project.
 
 26-12-2026 || Revised some golang basics via some coding challanges.
+
+27-12-2026 || Revisited the omarchy codebase to look into the concepts learnt in past.
