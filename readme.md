@@ -747,3 +747,5 @@
 26-12-2026 || Revised some golang basics via some coding challanges.
 
 27-12-2026 || Revisited the omarchy codebase to look into the concepts learnt in past.
+
+28-12-2026 || Learnt about service workers and implemented push notification example.
