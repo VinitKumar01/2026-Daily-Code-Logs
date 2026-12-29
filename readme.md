@@ -749,3 +749,5 @@
 27-12-2026 || Revisited the omarchy codebase to look into the concepts learnt in past.
 
 28-12-2026 || Learnt about service workers and implemented push notification example.
+
+29-12-2026 || Revised some more omarchy concepts.
