@@ -751,3 +751,5 @@
 28-12-2026 || Learnt about service workers and implemented push notification example.
 
 29-12-2026 || Revised some more omarchy concepts.
+
+30-12-2026 || Completed the setup of a learning project to learn performance and cost optimization fixing real-world production issues.
